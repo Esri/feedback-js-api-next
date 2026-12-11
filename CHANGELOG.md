@@ -289,7 +289,7 @@ TBD
 
 ### Core API breaking changes
 
-- The global TypeScript namespace `__esri` and its `@arcgis/core/interfaces.d.ts` file were removed. Import types directly from their `@arcgis/core` modules. See [TypeScript import changes](../v5-0/#typescript-import-changes) for examples. If your app has some usages remaining, refactor using a previous version of the codemod: `npx @arcgis/codemod@5.2 run refactor-out-esri-namespace`.
+- The global TypeScript namespace `__esri` and its `@arcgis/core/interfaces.d.ts` file were removed. Import types directly from their `@arcgis/core` modules. See [TypeScript import changes](https://developers.arcgis.com/javascript/latest/v5-0/#typescript-import-changes) for examples. If your app has some usages remaining, refactor using a previous version of the codemod: `npx @arcgis/codemod@5.2 run refactor-out-esri-namespace`.
 - Service-backed layers, such as [FeatureLayer](https://developers.arcgis.com/javascript/latest/references/core/layers/FeatureLayer), now fetch z or m values required for rendering or labeling, even if [returnZ](https://developers.arcgis.com/javascript/latest/references/core/layers/FeatureLayer#returnZ) or [returnM](https://developers.arcgis.com/javascript/latest/references/core/layers/FeatureLayer#returnM) is explicitly set to `false`.
 - The [`attributionMode`](https://developers.arcgis.com/javascript/latest/references/core/views/DOMContainer/#attributionMode) property now defaults to `"auto"`, matching the CSS `color-scheme` (when defined).
 
